@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "urlmatcher": {
+      "type": "http",
+      "url": "https://api.urlmatcher.com/functions/v1/mcp"
+    }
+  }
+}
