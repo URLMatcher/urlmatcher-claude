@@ -1,0 +1,21 @@
+{
+  "name": "urlmatcher",
+  "version": "1.1.0",
+  "description": "Audit site health and on-page content, investigate 404s, find internal link opportunities, analyze Search Console and review migrations with URLMatcher.",
+  "author": {
+    "name": "URLMatcher",
+    "url": "https://urlmatcher.com"
+  },
+  "homepage": "https://urlmatcher.com/features/claude",
+  "privacyPolicyUrl": "https://urlmatcher.com/privacy",
+  "keywords": [
+    "seo",
+    "internal-linking",
+    "search-console",
+    "rankings",
+    "migration",
+    "redirects",
+    "crawl",
+    "mcp"
+  ]
+}
