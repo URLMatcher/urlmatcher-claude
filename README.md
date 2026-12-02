@@ -1,10 +1,22 @@
 # URLMatcher for Claude
 
-Use your own crawl findings, internal link graph and Google Search Console data in Claude. The Claude Code plugin includes a [site review](plugins/urlmatcher/skills/site-review/SKILL.md) and a [migration review](plugins/urlmatcher/skills/migration-review/SKILL.md).
+Audit technical SEO, check page titles and headings, find broken links and internal link opportunities, analyze Google Search Console performance, and review redirects and site migrations.
 
-## Connect Claude
+[Setup for Claude](#setup) · [URLMatcher guide](https://urlmatcher.com/features/claude)
 
-[URLMatcher for Claude and Claude Code](https://urlmatcher.com/features/claude)
+## Questions to try
+
+| Task | Prompt |
+| --- | --- |
+| Review on-page issues | Which pages have a missing title or H1 in my latest crawl? Show their URLs. |
+| Fix broken links | Which URLs returned a 404, and which pages link to them? |
+| Improve internal links | Find a page with few inlinks and show a relevant source passage where I could add a link. |
+| Investigate search performance | Compare this page’s clicks, impressions and average position over the last two complete months. |
+| Check a migration | Show the affected URLs and redirect findings from my saved migration check. |
+
+Crawl questions use a completed URLMatcher crawl. For search performance, connect the site's Google Search Console property in URLMatcher. A new crawl or link analysis may use your account allowances.
+
+## Setup
 
 **Claude on the web or desktop.** Open **Settings → Connectors → Add custom connector**, name it **URLMatcher**, and paste the following server URL. Select **Connect** and sign in to URLMatcher.
 
@@ -23,12 +35,4 @@ https://api.urlmatcher.com/functions/v1/mcp
 
 In the MCP menu, select URLMatcher and authenticate. The plugin includes workflows for everyday site audits and migration reviews. For a connection without the plugin, run `claude mcp add --transport http urlmatcher https://api.urlmatcher.com/functions/v1/mcp` and authenticate from `/mcp`.
 
-## Try a site review
-
-- “Which pages in my latest completed crawl have a missing title or H1?”
-- “Find a page with few internal links and show where a relevant link could fit.”
-- “Which queries lost clicks compared with last month?”
-
-Select a project you own. Search performance requires a connected Search Console property. Starting crawls or analyses can use your account allowances.
-
-[Claude setup and examples](https://urlmatcher.com/features/claude) · [URLMatcher](https://urlmatcher.com/) · [Open your projects](https://app.urlmatcher.com) · [Support](https://urlmatcher.com/contact) · [Privacy](https://urlmatcher.com/privacy) · [Terms](https://urlmatcher.com/terms)
+[URLMatcher](https://urlmatcher.com/) · [Open your projects](https://app.urlmatcher.com) · [Support](https://urlmatcher.com/contact) · [Privacy](https://urlmatcher.com/privacy) · [Terms](https://urlmatcher.com/terms)
