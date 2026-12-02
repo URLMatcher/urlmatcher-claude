@@ -1,0 +1,17 @@
+{
+  "name": "urlmatcher-claude",
+  "metadata": {
+    "description": "Technical SEO, site audits and search performance with URLMatcher."
+  },
+  "owner": {
+    "name": "URLMatcher",
+    "url": "https://urlmatcher.com"
+  },
+  "plugins": [
+    {
+      "name": "urlmatcher",
+      "source": "./plugins/urlmatcher",
+      "description": "Audit crawl issues, improve internal links, investigate rankings and validate redirects with your URLMatcher account."
+    }
+  ]
+}
