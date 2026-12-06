@@ -1,7 +1,8 @@
 {
   "name": "urlmatcher",
+  "displayName": "URLMatcher",
   "version": "1.1.0",
-  "description": "Audit technical SEO, check page titles and headings, find broken links and internal link opportunities, analyze Google Search Console performance, and review redirects and site migrations.",
+  "description": "Audit technical SEO, trace broken links, find internal linking opportunities, compare Google Search Console performance, and review redirects after a site migration.",
   "author": {
     "name": "URLMatcher",
     "url": "https://urlmatcher.com"
